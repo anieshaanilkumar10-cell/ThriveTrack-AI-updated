@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+thrivetrack.db
+.streamlit/secrets.toml
